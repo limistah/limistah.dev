@@ -22,3 +22,15 @@ For my parents, working hard for them was to ensure we got to school on time, ha
 
 Also, we should understand hard work can not be fully internalized if the concept of work is not internalized. Work from my mechanical engineering training is a transfer of energy, and believe me when I say we are always working; it's just that some work we do produces nothing, hence the need to always aim at doing _productive_ work. We should always aim to transfer our energy to something that could also transfer our output into another system or body.
 
+
+---
+
+Meeting new people increases your luck.
+
+Working on new problems increases your luck.
+
+I have been extremely lucky in my life only because I noticed that I have applied these principles. The story of Josplay and my ReactAudioTrimmer. This blog being an evidence of my writing skills to Smashing and Logrocket. And for the next decade, I am setting the stage for the lucks I will need by that time. Remembering work to me has to be productive, and it has to be hard, done with discipline and dedication.
+
+Not any successful person I know did not create their luck, regardless of talent. Luck is what we call a lot of hardwork either with a developed skill or natural talent. Steph Curry still had to work hard even though his dad had a good foundation for him as ex-NBA player.
+
+Would you create your lucks or let the universe weave one for you out of the thin air?
