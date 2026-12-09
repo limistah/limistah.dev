@@ -28,7 +28,9 @@ Also, Humans are the worst to manage; we rarely follow instructions and castigat
 
 You can't fully understand hard work if you haven't internalized the concept of work. Work from my Mechanical Engineering training is a transfer of energy, and believe me(your engineer, not doctor) when I say we are always working; 
 
-Some work harder enough that their net output is zero; they work very inefficiently, hence the need to yearn for doing _productive_ work. Productivity transfers energy from a productive system or entity to another. My teachers taught me so I can be productive; hence they were productive - I need a footnote here. And accumulated productivity is like a no-strategy for success.
+Some work harder enough that their net output is zero; they work very inefficiently, hence the need to yearn for doing _productive_ work. Productivity transfers energy from a productive system or entity to another. 
+
+My teachers taught me so I can be productive; hence they were productive - I need a footnote here. And accumulated productivity is like a no-strategy for success.
 
 For a teacher to pass down their knowledge to a set of students, he must have a solid understanding of what he wants to teach - meaning he must have previously studied it in the past, a process that requires diligence and dedication; there has to be a classroom, and students willing to be told they were wrong even if they can't ascertain their teacher is right.  This is pure discipline.
 
