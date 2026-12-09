@@ -20,7 +20,7 @@ While I had to juggle school and my work responsibilities, I needed to be physic
 
 As a kid, for me to earn the praise of the adults around me as a hard worker required that my tasks as assigned by my parents, teachers and neighbors were duly fulfilled. I had to carry out my daily routine at home while attending school and madrasah, without forgetting the unpredictable errands that were common in the neighborhood. 
 
-To another child, working hard meant ensuring they attended school, went to the weekly church service and maybe helped with their parents' business. To some it was just ensuring they attended school, and an occasional weekend religious service.
+To another child, working hard meant ensuring they attended school, went to the weekly church service and maybe helped with their parents' business. To some it was just ensuring they attended school and an occasional weekend religious service.
 
 For my parents, working hard for them was to ensure we got to school on time, had food, attended madrasah and prepared for the next day's activities. Now that I am an adult with my responsibilities, I find them even harder than being the executor of these tasks - every adult hates bills and would default to irresponsibility if allowed. 
 
@@ -28,9 +28,9 @@ Also, Humans are the worst to manage; we rarely follow instructions and castigat
 
 You can't fully understand hard work if you haven't internalized the concept of work. Work from my Mechanical Engineering training is a transfer of energy, and believe me(your engineer, not doctor) when I say we are always working; 
 
-Some work harder enough that their net output is zero; they work very inefficiently, hence the need to always aim at doing _productive_ work. Productive work aims to transfer energy to another productive system or entity. My teachers taught me so I can be productive; hence they were productive - I need a footnote here. And success alone is not just being productive.
+Some work harder enough that their net output is zero; they work very inefficiently, hence the need to yearn for doing _productive_ work. Productivity transfers energy from a productive system or entity to another. My teachers taught me so I can be productive; hence they were productive - I need a footnote here. And accumulated productivity is like a no-strategy for success.
 
-For a teacher to pass down their knowledge to a set of students, he must have a solid understanding of what he wants to teach - meaning he must have previously studied it in the past, a process that requires diligent and dedication; there has to be a classroom, and students willing to be told they were wrong even if they can't ascertain their teacher is right.  This is pure discipline.
+For a teacher to pass down their knowledge to a set of students, he must have a solid understanding of what he wants to teach - meaning he must have previously studied it in the past, a process that requires diligence and dedication; there has to be a classroom, and students willing to be told they were wrong even if they can't ascertain their teacher is right.  This is pure discipline.
 
 
 
