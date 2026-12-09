@@ -36,7 +36,23 @@ My teachers taught me so I can be productive; hence they were productive - I nee
 
 For a teacher to pass down their knowledge to a set of students, he must have a solid understanding of what he wants to teach - meaning he must have previously studied it in the past, a process that requires diligence and dedication; there has to be a classroom, and students willing to be told they were wrong even if they can't ascertain their teacher is right.  This is pure discipline.
 
+Discipline is a mastery of self-control that leads to the attainment of certain goals, and we can see how this relates to work. The level of discipline an individual possesses when executing a task determines how hard they work. And this can also explain how humans can be so great at something and be worse at others.
 
+To do work is to be disciplined enough to give the adequate attention and resources that a task at hand requires. Resources can be anything: money, time, electricity, minerals, food are resources. A disciplined student ready to study will give their attention, money, time and energy to their studies. 
+
+I would propose that the rate of hard work is the amount of these distributed resources to the available resources. The more resources allocated to a task, the more discipline is required to keep other things from hijacking those resources, in essence translating to the amount of work needed to be productive.
+
+Be wary of the Macho Man, who assumes they have an infinite amount of Discipline to distribute around. Trying to work hard – applying discipline –  on everything leads to an intolerable degree of toxicity stemming from the perception of doing too much. For some people it is a cover for insecurities; for others it is required for them to stay grounded on their main goal.
+
+As Andrew Ng said in his advice, you don't have to work hard every time; even the south wind that moderates the temperature slacks off sometimes to give us El Niño – not really. Knowing when to work hard and when not to work hard can relate to knowing when to sleep and when to wake. For me, the goal ahead determines how the resources are distributed.
+
+Knowing the foregone alternatives also helps to determine how much hard work is required. Some people work hard sacrificing their families; some work harder on their families sacrificing their careers. What you can settle to lose can be a good metric on what you need to prioritize your discipline and hard work for.
+
+Another secret I discovered is understanding your body and self. Waking up early can be an advantage depending on tasks at hand; the same goes for sleeping late. Your rhythm and patterns can help you make a smarter decisions.
+
+Success at a current stage is an invitation to the next in the hierarchy. Graduating from college can be an invitation to work at some companies; some extra activities like networking effectively and attending internships can give the same result. But sometimes the rewards are always cashed at a later date. 
+
+Luck for some can be magic, something we just can't explain. As a believer in God, I believe this can happen, but not in a completely uncontrollable way. There is a reason why just one person out of millions of gamblers can win a jackpot. I don't advise playing an unpredictable game.
 
 ---
 
@@ -50,11 +66,3 @@ Not any successful person I know did not create their luck, regardless of talent
 
 Would you create your luck or let the universe weave one for you out of the thin air?
 
-
-Hard work requires discipline
-Discipline at different levels
-Discipline has budget and should be wisely spent.
-The level of the discipline means how much harder you work. In essence how much resources you’re dedicating to the work and you’re sacrificing from other things that require your attention
-You have to work hard at different things. Overtime means we’re depriving some social life, paying for extra lessons, materials tools, or even a conference is also working harder.
-You don’t have to always work hard
-Understanding your rhythm can help to improve how you work.
