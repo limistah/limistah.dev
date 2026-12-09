@@ -14,13 +14,15 @@ Honestly, I could not tell.
 
 From my perspective, I was only doing things that I needed to do even if they seemed irrational and very unrewarding to my friends. In retrospect, I am wondering what made them successful, and the obvious answer is that _old habits die hardest!_
 
-Hard work has many definitions; as a kid I knew it as any process that causes excruciating physical stress. An early morning search for water is working hard; growing up, I realized that is partially wrong. I worked hard during my ND and HND, and those were some of my softest days ever, especially as my earnings significantly increased during my HND programme.
+Hard work has many definitions; as a kid I knew it as any process involving excruciating physical stress or strain. An early morning search for water is working hard. This can be true in some scenarios, but partially wrong if we consider a relative guide to success. 
+
+I worked _very_ hard during my ND and HND, and those were some of my softest days ever, especially as my earnings significantly increased during my HND programme. Yet, I had successful programmes, and in a future time utilize the certificates from these programs to attain higher certifications and degrees.
 
 While I had to juggle school and my work responsibilities, I needed to be physically agile, mobile when I needed to, also cheat sleep when required and never pay it back - only for it to catch up with me in my later days. I believe the ingredients for successful hard work are the discipline and determination it requires, and not necessarily the physical stress it demands.
 
-As a kid, for me to earn the praise of the adults around me as a hard worker required that my tasks as assigned by my parents, teachers and neighbors were duly fulfilled. I had to carry out my daily routine at home while attending school and madrasah, without forgetting the unpredictable errands that were common in the neighborhood. 
+As a kid, earning the worthy attention of the adults around me as a hard worker required that my tasks as assigned by my parents, teachers and neighbors were duly fulfilled. I had to carry out my daily routine at home while attending school and madrasah, without forgetting the unpredictable errands that were common in the neighborhood. 
 
-To another child, working hard meant ensuring they attended school, went to the weekly church service and maybe helped with their parents' business. To some it was just ensuring they attended school and an occasional weekend religious service.
+To another child, working hard meant ensuring they attended school, went to the weekly church service and maybe helped with their parents' business. To some it was only ensuring they attended school and an occasional weekend religious service. Hard work is always relative.
 
 For my parents, working hard for them was to ensure we got to school on time, had food, attended madrasah and prepared for the next day's activities. Now that I am an adult with my responsibilities, I find them even harder than being the executor of these tasks - every adult hates bills and would default to irresponsibility if allowed. 
 
