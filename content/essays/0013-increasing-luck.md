@@ -18,7 +18,7 @@ Hard work has many definitions; as a kid I knew it as any process that causes ex
 
 While I had to juggle school and my work responsibilities, I needed to be physically agile, mobile when I needed to, also cheat sleep when required and never pay it back - only for it to catch up with me in my later days. I believe the ingredients for successful hard work are the discipline and determination it requires, and not necessarily the physical stress it demands.
 
-As a kid, for me to earn the praise of the adults around me as a hard worker required that my tasks as assigned by my parents, teachers and neighbors were duly fulfilled. I had to carry out my daily routine at home, yet attend school and madrasah at the same time, not forgetting the unpredictable errands that are frequent in the neighborhood. 
+As a kid, for me to earn the praise of the adults around me as a hard worker required that my tasks as assigned by my parents, teachers and neighbors were duly fulfilled. I had to carry out my daily routine at home while attending school and madrasah, without forgetting the unpredictable errands that were common in the neighborhood. 
 
 To another child, working hard meant ensuring they attended school, went to the weekly church service and maybe helped with their parents' business. To some it was just ensuring they attended school, and an occasional weekend religious service.
 
@@ -26,7 +26,7 @@ For my parents, working hard for them was to ensure we got to school on time, ha
 
 Also, Humans are the worst to manage; we rarely follow instructions and castigate others that do.
 
-Hard work can not be fully understood if the concept of work is not internalized. Work from my Mechanical Engineering training is a transfer of energy, and believe me(your engineer, not doctor) when I say we are always working; 
+You can't fully understand hard work if you haven't internalized the concept of work. Work from my Mechanical Engineering training is a transfer of energy, and believe me(your engineer, not doctor) when I say we are always working; 
 
 Some work harder enough that their net output is zero; they work very inefficiently, hence the need to always aim at doing _productive_ work. Productive work aims to transfer energy to another productive system or entity. My teachers taught me so I can be productive; hence they were productive - I need a footnote here. And success alone is not just being productive.
 
@@ -49,6 +49,7 @@ Would you create your luck or let the universe weave one for you out of the thin
 
 Hard work requires discipline
 Discipline at different levels
+Discipline has budget and should be wisely spent.
 The level of the discipline means how much harder you work. In essence how much resources you’re dedicating to the work and you’re sacrificing from other things that require your attention
 You have to work hard at different things. Overtime means we’re depriving some social life, paying for extra lessons, materials tools, or even a conference is also working harder.
 You don’t have to always work hard
