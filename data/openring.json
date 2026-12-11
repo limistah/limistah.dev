@@ -1,101 +1,115 @@
 [
   {
-    "title": "AWS Lambda now supports orchestrating MicroVMs with Lambda durable functions",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm",
-    "date": "2026-11-25T20:00:00Z",
-    "source": "Recent Announcements",
-    "source_link": "https://aws.amazon.com/about-aws/whats-new/recent/"
-  },
-  {
-    "title": "Introducing Search for Agents",
-    "link": "https://blog.cloudflare.com/search-for-agents",
-    "date": "2026-11-25T14:00:00Z",
+    "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+    "link": "https://blog.cloudflare.com/open-sourcing-infire",
+    "date": "2026-12-11T14:00:00Z",
     "source": "Cloudflare Blog",
     "source_link": "https://blog.cloudflare.com/"
   },
   {
-    "title": "Pluralistic: New York vs auto-enshittification (25 Nov 2026)",
-    "link": "https://pluralistic.net/2026/11/25/empire-state-strikes-back",
-    "date": "2026-11-25T13:42:12Z",
-    "source": "Pluralistic: Daily links from Cory Doctorow",
-    "source_link": "https://pluralistic.net"
-  },
-  {
-    "title": "AI Search - Introducing Search for Agents",
-    "link": "https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents",
-    "date": "2026-11-25T00:00:00Z",
+    "title": "AI Search - Turn on Search for Agents with the API",
+    "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-search-for-agents-api",
+    "date": "2026-12-11T00:00:00Z",
     "source": "Cloudflare changelogs",
     "source_link": "https://developers.cloudflare.com/changelog/"
   },
   {
-    "title": "Built for trust and control: Powering the next wave of AI agents across Google Workspace and Google Cloud",
-    "link": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise",
-    "date": "2026-11-24T17:00:00Z",
-    "source": "Cloud Blog",
-    "source_link": "https://cloud.google.com/blog/"
-  },
-  {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "link": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "date": "2026-11-24T13:00:00Z",
-    "source": "OpenAI News",
-    "source_link": "https://openai.com/news"
-  },
-  {
-    "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
-    "link": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls",
-    "date": "2026-11-24T05:01:14Z",
+    "title": "How Jamf built an agentic AI assistant with Amazon Bedrock AgentCore",
+    "link": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore",
+    "date": "2026-12-10T22:29:27Z",
     "source": "Artificial Intelligence",
     "source_link": "https://aws.amazon.com/blogs/machine-learning/"
   },
   {
-    "title": "sneakernet: a slow, decentralized messaging network",
-    "link": "https://drewdevault.com/blog/Introducing-sneakernet",
-    "date": "2026-11-23T00:00:00Z",
-    "source": "Drew DeVault's blog",
-    "source_link": "https://drewdevault.com"
+    "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+    "date": "2026-12-10T21:22:00Z",
+    "source": "Recent Announcements",
+    "source_link": "https://aws.amazon.com/about-aws/whats-new/recent/"
   },
   {
-    "title": "\"And You Would be Supporting a Local Paper\"",
-    "link": "https://aphyr.com/posts/429-and-you-would-be-supporting-a-local-paper",
-    "date": "2026-11-22T09:46:19-05:00",
-    "source": "Aphyr: Posts",
-    "source_link": "https://aphyr.com/"
+    "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
+    "link": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster",
+    "date": "2026-12-10T17:00:00Z",
+    "source": "Cloud Blog",
+    "source_link": "https://cloud.google.com/blog/"
   },
   {
-    "title": "Small businesses, big results: How teams scale with AI",
-    "link": "https://blog.google/products-and-platforms/products/workspace/google-workspace-gemini-small-business-stories",
-    "date": "2026-11-19T17:00:00Z",
+    "title": "Accurate, robust transcription for real-world audio",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
+    "date": "2026-12-10T17:00:00Z",
     "source": "Google Cloud",
     "source_link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/"
   },
   {
-    "title": "sysdeck: Raycast for Linux & BSD",
-    "link": "https://xn--gckvb8fzb.com/sysdeck-raycast-for-linux-bsd",
-    "date": "2026-11-18T12:35:40Z",
+    "title": "Investing in San Francisco",
+    "link": "https://openai.com/index/investing-in-san-francisco-housing",
+    "date": "2026-12-10T15:00:00Z",
+    "source": "OpenAI News",
+    "source_link": "https://openai.com/news"
+  },
+  {
+    "title": "Pluralistic: Swindle or scam (10 Dec 2026)",
+    "link": "https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o",
+    "date": "2026-12-10T09:20:33Z",
+    "source": "Pluralistic: Daily links from Cory Doctorow",
+    "source_link": "https://pluralistic.net"
+  },
+  {
+    "title": "HMX Blue Star Silent Tactile",
+    "link": "https://xn--gckvb8fzb.com/hmx-blue-star-silent-tactile",
+    "date": "2026-12-10T09:12:54Z",
     "source": "マリウス",
     "source_link": "https://xn--gckvb8fzb.com/"
   },
   {
-    "title": "\"No way to prevent this\" say users of only language where this regularly happens",
-    "link": "https://xeiaso.net/shitposts/no-way-to-prevent-this/memory-safety/CVE-2026-123633",
-    "date": "2026-11-18T00:00:00Z",
-    "source": "Xe Iaso's blog",
-    "source_link": "https://xeiaso.net/"
-  },
-  {
-    "title": "Microsoft and Oracle bring agentic AI into flow of enterprise work",
-    "link": "https://azure.microsoft.com/en-us/blog/microsoft-and-oracle-bring-agentic-ai-into-flow-of-enterprise-work",
-    "date": "2026-11-17T18:35:00Z",
+    "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+    "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications",
+    "date": "2026-12-09T18:00:00Z",
     "source": "Microsoft Azure Blog",
     "source_link": "https://azure.microsoft.com/en-us/blog/"
   },
   {
-    "title": "Summary of changes for October 2026",
+    "title": "Did Google Break Their Hardware Security Keys?",
+    "link": "https://aphyr.com/posts/433-did-google-break-their-hardware-security-keys",
+    "date": "2026-12-08T16:29:05-05:00",
+    "source": "Aphyr: Posts",
+    "source_link": "https://aphyr.com/"
+  },
+  {
+    "title": "Status update December 2026",
+    "link": "https://willowbarraco.fr/status-update-2026-12",
+    "date": "2026-12-05T00:00:00Z",
+    "source": "Willow's feed",
+    "source_link": "https://www.willowbarraco.fr/"
+  },
+  {
+    "title": "A weird little terminal emulator",
+    "link": "https://drewdevault.com/blog/A-weird-little-terminal",
+    "date": "2026-12-04T00:00:00Z",
+    "source": "Drew DeVault's blog",
+    "source_link": "https://drewdevault.com"
+  },
+  {
+    "title": "Summary of changes for November 2026",
     "link": "https://100r.ca/site/log.html",
-    "date": "2026-11-01T07:00:00Z",
+    "date": "2026-12-01T07:00:00Z",
     "source": "Hundred Rabbits",
     "source_link": "https://100r.ca"
+  },
+  {
+    "title": "Temporary credentials travel with requests",
+    "link": "https://tigrisdata.com/blog/temp-creds",
+    "date": "2026-12-01T00:00:00Z",
+    "source": "Xe Iaso's blog",
+    "source_link": "https://xeiaso.net/"
+  },
+  {
+    "title": "Hare 0.26.3 released",
+    "link": "https://harelang.org/blog/2026-12-01-hare-0.26.3-released",
+    "date": "2026-12-01T00:00:00Z",
+    "source": "Blogs on The Hare programming language",
+    "source_link": "https://harelang.org/blog/"
   },
   {
     "title": "Agent UX: Building developer tools for humans and their coding agents",
@@ -124,19 +138,5 @@
     "date": "2026-09-27T00:00:00Z",
     "source": "Julia Evans",
     "source_link": "https://jvns.ca"
-  },
-  {
-    "title": "We Spoke With Entrepreneurs Living the \"7 Vibe 3\" Lifestyle",
-    "link": "https://cadence.moe/blog/2026-09-10-we-spoke-with-entrepreneurs-living-the-7-vibe-3-lifestyle",
-    "date": "2026-09-10T07:00:01Z",
-    "source": "Cadence's Weblog",
-    "source_link": "https://cadence.moe/blog"
-  },
-  {
-    "title": "Changes to SourceHut's terms of service regarding LLMs",
-    "link": "https://sourcehut.org/blog/2026-08-27-tos-changes-and-llms",
-    "date": "2026-08-27T00:00:00Z",
-    "source": "Blogs on Sourcehut",
-    "source_link": "https://sourcehut.org/blog/"
   }
 ]
