@@ -1,7 +1,7 @@
 ---
 title: We create our luck
 date: 2026-10-10
-summary: I have worked harder without realizing; consequently, greater things have unintentionally happened in my life which, in hindsight, I am grateful for. Now that I tend to have slowed down but subconsciously work even harder than I used to, I wonder if it is a habit or if I am born a hard worker.
+summary: I have worked harder without realizing; consequently, greater things have unintentionally happened in my life which, in hindsight, I am grateful for. Now that I tend to have slowed down but subconsciously work even harder than I used to, I wonder if it is a habit or if I was born a hard worker.
 ---
 
 As a boy back in the hood, I was regarded as a weakling; I did not withstand pain as much as my peers could. During break periods at primary school, I played back-man (defensive position) in a [monkey post](https://seye.medium.com/monkey-post-68e641c01e97) football game, and I was excellent at it. My peers would go on to do different _extreme_ but perfected acrobatic stunts - dingba, back-flips, but I would rather remain a spectator, in complete awe of these precious abilities.
@@ -42,27 +42,20 @@ To do work is to be disciplined enough to give the adequate attention and resour
 
 I would propose that the rate of hard work is the amount of these distributed resources to the available resources. The more resources allocated to a task, the more discipline is required to keep other things from hijacking those resources, in essence translating to the amount of work needed to be productive.
 
-Be wary of the Macho Man, who assumes they have an infinite amount of Discipline to distribute around. Trying to work hard – applying discipline –  on everything leads to an intolerable degree of toxicity stemming from the perception of doing too much. For some people it is a cover for insecurities; for others it is required for them to stay grounded on their main goal.
+Be wary of the Macho Man, who assumes they have infinite discipline to distribute. Trying to work hard – applying discipline –  on everything leads to an intolerable degree of toxicity stemming from the perception of doing too much. For some people, it is a cover for insecurities; for others, it is required to stay grounded in their main goal.
 
 As Andrew Ng said in his advice, you don't have to work hard every time; even the south wind that moderates the temperature slacks off sometimes to give us El Niño – not really. Knowing when to work hard and when not to work hard can relate to knowing when to sleep and when to wake. For me, the goal ahead determines how the resources are distributed.
 
-Knowing the foregone alternatives also helps to determine how much hard work is required. Some people work hard sacrificing their families; some work harder on their families sacrificing their careers. What you can settle to lose can be a good metric on what you need to prioritize your discipline and hard work for.
+Knowing the [foregone alternatives](https://en.wikipedia.org/wiki/Opportunity_cost) also helps to determine how much hard work is required. Some people work hard sacrificing their families; some work harder on their families sacrificing their careers. What you can settle to lose can be a good metric on what you need to prioritize your discipline and hard work for.
 
-Another secret I discovered is understanding your body and self. Waking up early can be an advantage depending on tasks at hand; the same goes for sleeping late. Your rhythm and patterns can help you make a smarter decisions.
+Exhaustion is real, either body or mind. I always praise my God when I face it; it is a progressive sign. Yet, the speed of recovery is crucial; hence, understanding your body and mind is a prerequisite. Waking up early can be an advantage depending on tasks at hand; the same goes for sleeping late. Your rhythm and patterns can help you make smarter decisions.
 
 Success at a current stage is an invitation to the next in the hierarchy. Graduating from college can be an invitation to work at some companies; some extra activities like networking effectively and attending internships can give the same result. But sometimes the rewards are always cashed at a later date. 
 
-Luck for some can be magic, something we just can't explain. As a believer in God, I believe this can happen, but not in a completely uncontrollable way. There is a reason why just one person out of millions of gamblers can win a jackpot. I don't advise playing an unpredictable game.
+Luck for some can be magic, something we just can't explain. As a believer in God, I believe in its possibility, but not in a totally uncontrollable way. There is a reason why just one person out of millions of gamblers can win a jackpot. I advise against situations that have the[Pareto distribution](https://en.wikipedia.org/wiki/Pareto_distribution) – high risk, high stakes.
 
----
+Posting on social media, attending industry events, volunteering at social events, religious events, participating in sports, upskilling, even attending parties are all opportunities to increase luck. Luck is not until it is random; being intentional can make it random if the expected result is not immediate.
 
-Meeting new people increases your luck.
+In the early part, when I was undirected with a blurry vision of where I wanted to be, I said yes to everything that came my way. Made me versatile, yet it sharpened my vision and created some related opportunities for me in a distant future. Also, it helped me to now recognize what to say no to – I know what increases my luck and what does not, and to know when the returns [start to diminish](https://en.wikipedia.org/wiki/Diminishing_returns) – a critical time to stop increasing efforts.
 
-Working on new problems increases your luck.
-
-I have been extremely lucky in my life only because I noticed that I have applied these principles. The story of Josplay and my ReactAudioTrimmer. This blog being an evidence of my writing skills to Smashing and Logrocket. And for the next decade, I am setting the stage for the lucks I will need by that time. Remembering work to me has to be productive, and it has to be hard, done with discipline and dedication.
-
-Not any successful person I know did not create their luck, regardless of talent. Luck is what we call a lot of hardwork either with a developed skill or natural talent. Steph Curry still had to work hard even though his dad had a good foundation for him as ex-NBA player.
-
-Would you create your luck or let the universe weave one for you out of the thin air?
-
+Except you have settled, achieved what you set out to accomplish with your life, hard work will increase your success, but going out and mixing with people and nature is where the secret to being lucky lies. I am sure you have not settled; you definitely would want to try something new to increase that chance of being successful. Is it a speaking engagement? If not, then what is your plan?
