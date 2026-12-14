@@ -1,17 +1,38 @@
 [
   {
+    "title": "Why “fast wrong answers” break autonomous AI — and the right approach to fix it",
+    "link": "https://cloud.google.com/blog/products/media-entertainment/why-fast-wrong-answers-break-autonomous-ai-and-the-right-approach-to-fix-it",
+    "date": "2026-12-14T13:00:00Z",
+    "source": "Cloud Blog",
+    "source_link": "https://cloud.google.com/blog/"
+  },
+  {
+    "title": "K2 - K2 Consume latency down 19%",
+    "link": "https://developers.cloudflare.com/changelog/post/2026-12-14-consume-read-throughput",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "Cloudflare changelogs",
+    "source_link": "https://developers.cloudflare.com/changelog/"
+  },
+  {
+    "title": "My Year in Review 2026",
+    "link": "https://ines.io/blog/year-in-review-2026",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "ines.io",
+    "source_link": "https://ines.io"
+  },
+  {
+    "title": "Bullying works",
+    "link": "https://xeiaso.net/blog/2026/bullying-works",
+    "date": "2026-12-13T00:00:00Z",
+    "source": "Xe Iaso's blog",
+    "source_link": "https://xeiaso.net/"
+  },
+  {
     "title": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
     "link": "https://pluralistic.net/2026/12/12/vaderism",
     "date": "2026-12-12T19:01:54Z",
     "source": "Pluralistic: Daily links from Cory Doctorow",
     "source_link": "https://pluralistic.net"
-  },
-  {
-    "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
-    "link": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding",
-    "date": "2026-12-11T21:00:00Z",
-    "source": "Cloud Blog",
-    "source_link": "https://cloud.google.com/blog/"
   },
   {
     "title": "Introducing GPT‑6.3 Astra",
@@ -26,13 +47,6 @@
     "date": "2026-12-11T18:54:00Z",
     "source": "Recent Announcements",
     "source_link": "https://aws.amazon.com/about-aws/whats-new/recent/"
-  },
-  {
-    "title": "Workers AI - Introducing Clef 2: our most accurate decision model, now on Workers AI",
-    "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai",
-    "date": "2026-12-11T17:00:00Z",
-    "source": "Cloudflare changelogs",
-    "source_link": "https://developers.cloudflare.com/changelog/"
   },
   {
     "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
@@ -98,25 +112,11 @@
     "source_link": "https://100r.ca"
   },
   {
-    "title": "Temporary credentials travel with requests",
-    "link": "https://tigrisdata.com/blog/temp-creds",
-    "date": "2026-12-01T00:00:00Z",
-    "source": "Xe Iaso's blog",
-    "source_link": "https://xeiaso.net/"
-  },
-  {
     "title": "Hare 0.26.3 released",
     "link": "https://harelang.org/blog/2026-12-01-hare-0.26.3-released",
     "date": "2026-12-01T00:00:00Z",
     "source": "Blogs on The Hare programming language",
     "source_link": "https://harelang.org/blog/"
-  },
-  {
-    "title": "Agent UX: Building developer tools for humans and their coding agents",
-    "link": "https://ines.io/blog/agent-ux-developer-tools",
-    "date": "2026-10-21T00:00:00Z",
-    "source": "ines.io",
-    "source_link": "https://ines.io"
   },
   {
     "title": "Reverse engineering the Variax guitar",
