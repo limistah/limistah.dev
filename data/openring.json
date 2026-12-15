@@ -1,52 +1,73 @@
 [
   {
-    "title": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
-    "link": "https://pluralistic.net/2026/12/12/vaderism",
-    "date": "2026-12-12T19:01:54Z",
-    "source": "Pluralistic: Daily links from Cory Doctorow",
-    "source_link": "https://pluralistic.net"
-  },
-  {
-    "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
-    "link": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding",
-    "date": "2026-12-11T21:00:00Z",
-    "source": "Cloud Blog",
-    "source_link": "https://cloud.google.com/blog/"
-  },
-  {
-    "title": "Introducing GPT‑6.3 Astra",
-    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "date": "2026-12-11T19:00:00Z",
+    "title": "The judgement bubble",
+    "link": "https://openai.com/index/the-judgement-bubble",
+    "date": "2026-12-15T18:00:00Z",
     "source": "OpenAI News",
     "source_link": "https://openai.com/news"
   },
   {
-    "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock",
-    "date": "2026-12-11T18:54:00Z",
-    "source": "Recent Announcements",
-    "source_link": "https://aws.amazon.com/about-aws/whats-new/recent/"
+    "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
+    "link": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn",
+    "date": "2026-12-15T17:00:00Z",
+    "source": "Cloud Blog",
+    "source_link": "https://cloud.google.com/blog/"
   },
   {
-    "title": "Workers AI - Introducing Clef 2: our most accurate decision model, now on Workers AI",
-    "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai",
-    "date": "2026-12-11T17:00:00Z",
-    "source": "Cloudflare changelogs",
-    "source_link": "https://developers.cloudflare.com/changelog/"
-  },
-  {
-    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-    "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
-    "date": "2026-12-11T16:12:47Z",
+    "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
+    "link": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick",
+    "date": "2026-12-15T16:39:10Z",
     "source": "Artificial Intelligence",
     "source_link": "https://aws.amazon.com/blogs/machine-learning/"
   },
   {
-    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-    "link": "https://blog.cloudflare.com/pq-your-domain",
-    "date": "2026-12-11T15:59:41Z",
+    "title": "AWS Cost Categories now supports Amazon Bedrock product attributes",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cost-categories-amazon-bedrock",
+    "date": "2026-12-15T14:37:00Z",
+    "source": "Recent Announcements",
+    "source_link": "https://aws.amazon.com/about-aws/whats-new/recent/"
+  },
+  {
+    "title": "Workers - Detect post-quantum TLS connections in Workers",
+    "link": "https://developers.cloudflare.com/changelog/post/2026-12-15-tls-client-key-exchange-group",
+    "date": "2026-12-15T00:00:00Z",
+    "source": "Cloudflare changelogs",
+    "source_link": "https://developers.cloudflare.com/changelog/"
+  },
+  {
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update",
+    "date": "2026-12-14T17:16:25Z",
     "source": "Cloudflare Blog",
     "source_link": "https://blog.cloudflare.com/"
+  },
+  {
+    "title": "Pluralistic: Daddy-Daughter podcast, 2026 edition (14 Dec 2026)",
+    "link": "https://pluralistic.net/2026/12/14/filial-piety-2",
+    "date": "2026-12-14T15:54:20Z",
+    "source": "Pluralistic: Daily links from Cory Doctorow",
+    "source_link": "https://pluralistic.net"
+  },
+  {
+    "title": "New to the web platform in November",
+    "link": "https://web.dev/blog/web-platform-11-2026?hl=en",
+    "date": "2026-12-14T08:00:00Z",
+    "source": "web.dev: Blog",
+    "source_link": "https://web.dev/blog/"
+  },
+  {
+    "title": "My Year in Review 2026",
+    "link": "https://ines.io/blog/year-in-review-2026",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "ines.io",
+    "source_link": "https://ines.io"
+  },
+  {
+    "title": "Bullying works",
+    "link": "https://xeiaso.net/blog/2026/bullying-works",
+    "date": "2026-12-13T00:00:00Z",
+    "source": "Xe Iaso's blog",
+    "source_link": "https://xeiaso.net/"
   },
   {
     "title": "Accurate, robust transcription for real-world audio",
@@ -98,13 +119,6 @@
     "source_link": "https://100r.ca"
   },
   {
-    "title": "Temporary credentials travel with requests",
-    "link": "https://tigrisdata.com/blog/temp-creds",
-    "date": "2026-12-01T00:00:00Z",
-    "source": "Xe Iaso's blog",
-    "source_link": "https://xeiaso.net/"
-  },
-  {
     "title": "Hare 0.26.3 released",
     "link": "https://harelang.org/blog/2026-12-01-hare-0.26.3-released",
     "date": "2026-12-01T00:00:00Z",
@@ -112,25 +126,11 @@
     "source_link": "https://harelang.org/blog/"
   },
   {
-    "title": "Agent UX: Building developer tools for humans and their coding agents",
-    "link": "https://ines.io/blog/agent-ux-developer-tools",
-    "date": "2026-10-21T00:00:00Z",
-    "source": "ines.io",
-    "source_link": "https://ines.io"
-  },
-  {
     "title": "Reverse engineering the Variax guitar",
     "link": "https://blog.brixit.nl/variax",
     "date": "2026-10-04T16:27:30Z",
     "source": "BrixIT Blog",
     "source_link": "https://blog.brixit.nl/"
-  },
-  {
-    "title": "New to the web platform in September",
-    "link": "https://web.dev/blog/web-platform-09-2026?hl=en",
-    "date": "2026-10-02T07:00:00Z",
-    "source": "web.dev: Blog",
-    "source_link": "https://web.dev/blog/"
   },
   {
     "title": "Replacing the old battery on rechargeable bike lights",
