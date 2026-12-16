@@ -1,59 +1,87 @@
 [
   {
-    "title": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
-    "link": "https://pluralistic.net/2026/12/12/vaderism",
-    "date": "2026-12-12T19:01:54Z",
-    "source": "Pluralistic: Daily links from Cory Doctorow",
-    "source_link": "https://pluralistic.net"
-  },
-  {
-    "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
-    "link": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding",
-    "date": "2026-12-11T21:00:00Z",
+    "title": "Advancing sovereign hyperscaler innovation in Germany",
+    "link": "https://cloud.google.com/blog/products/identity-security/advancing-sovereign-hyperscaler-innovation-in-germany",
+    "date": "2026-12-16T11:00:00Z",
     "source": "Cloud Blog",
     "source_link": "https://cloud.google.com/blog/"
   },
   {
-    "title": "Introducing GPT‑6.3 Astra",
-    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "date": "2026-12-11T19:00:00Z",
-    "source": "OpenAI News",
-    "source_link": "https://openai.com/news"
-  },
-  {
-    "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock",
-    "date": "2026-12-11T18:54:00Z",
-    "source": "Recent Announcements",
-    "source_link": "https://aws.amazon.com/about-aws/whats-new/recent/"
-  },
-  {
-    "title": "Workers AI - Introducing Clef 2: our most accurate decision model, now on Workers AI",
-    "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai",
-    "date": "2026-12-11T17:00:00Z",
+    "title": "Spectrum, Workers - Inbound UDP for Workers is now in public beta",
+    "link": "https://developers.cloudflare.com/changelog/post/2026-12-16-inbound-udp",
+    "date": "2026-12-16T00:00:00Z",
     "source": "Cloudflare changelogs",
     "source_link": "https://developers.cloudflare.com/changelog/"
   },
   {
-    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-    "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
-    "date": "2026-12-11T16:12:47Z",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "date": "2026-12-16T00:00:00Z",
+    "source": "OpenAI News",
+    "source_link": "https://openai.com/news"
+  },
+  {
+    "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays",
+    "date": "2026-12-15T22:56:00Z",
+    "source": "Recent Announcements",
+    "source_link": "https://aws.amazon.com/about-aws/whats-new/recent/"
+  },
+  {
+    "title": "Pluralistic: Fixing the world without being a buzzkill (15 Dec 2026)",
+    "link": "https://pluralistic.net/2026/12/15/hoa",
+    "date": "2026-12-15T21:31:16Z",
+    "source": "Pluralistic: Daily links from Cory Doctorow",
+    "source_link": "https://pluralistic.net"
+  },
+  {
+    "title": "Gemini Decision 2: A frontier decision model",
+    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+    "date": "2026-12-15T21:00:00Z",
+    "source": "Google Cloud",
+    "source_link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/"
+  },
+  {
+    "title": "How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock",
+    "link": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock",
+    "date": "2026-12-15T20:43:18Z",
     "source": "Artificial Intelligence",
     "source_link": "https://aws.amazon.com/blogs/machine-learning/"
   },
   {
-    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-    "link": "https://blog.cloudflare.com/pq-your-domain",
-    "date": "2026-12-11T15:59:41Z",
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "link": "https://blog.cloudflare.com/terms-and-privacy-policy-update",
+    "date": "2026-12-14T17:16:25Z",
     "source": "Cloudflare Blog",
     "source_link": "https://blog.cloudflare.com/"
   },
   {
-    "title": "Accurate, robust transcription for real-world audio",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-    "date": "2026-12-10T17:00:00Z",
-    "source": "Google Cloud",
-    "source_link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/"
+    "title": "The path from AI spend to AI value runs through your infrastructure",
+    "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure",
+    "date": "2026-12-14T17:00:00Z",
+    "source": "Microsoft Azure Blog",
+    "source_link": "https://azure.microsoft.com/en-us/blog/"
+  },
+  {
+    "title": "New to the web platform in November",
+    "link": "https://web.dev/blog/web-platform-11-2026?hl=en",
+    "date": "2026-12-14T08:00:00Z",
+    "source": "web.dev: Blog",
+    "source_link": "https://web.dev/blog/"
+  },
+  {
+    "title": "My Year in Review 2026",
+    "link": "https://ines.io/blog/year-in-review-2026",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "ines.io",
+    "source_link": "https://ines.io"
+  },
+  {
+    "title": "Bullying works",
+    "link": "https://xeiaso.net/blog/2026/bullying-works",
+    "date": "2026-12-13T00:00:00Z",
+    "source": "Xe Iaso's blog",
+    "source_link": "https://xeiaso.net/"
   },
   {
     "title": "HMX Blue Star Silent Tactile",
@@ -61,13 +89,6 @@
     "date": "2026-12-10T09:12:54Z",
     "source": "マリウス",
     "source_link": "https://xn--gckvb8fzb.com/"
-  },
-  {
-    "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-    "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications",
-    "date": "2026-12-09T18:00:00Z",
-    "source": "Microsoft Azure Blog",
-    "source_link": "https://azure.microsoft.com/en-us/blog/"
   },
   {
     "title": "Did Google Break Their Hardware Security Keys?",
@@ -98,13 +119,6 @@
     "source_link": "https://100r.ca"
   },
   {
-    "title": "Temporary credentials travel with requests",
-    "link": "https://tigrisdata.com/blog/temp-creds",
-    "date": "2026-12-01T00:00:00Z",
-    "source": "Xe Iaso's blog",
-    "source_link": "https://xeiaso.net/"
-  },
-  {
     "title": "Hare 0.26.3 released",
     "link": "https://harelang.org/blog/2026-12-01-hare-0.26.3-released",
     "date": "2026-12-01T00:00:00Z",
@@ -112,25 +126,11 @@
     "source_link": "https://harelang.org/blog/"
   },
   {
-    "title": "Agent UX: Building developer tools for humans and their coding agents",
-    "link": "https://ines.io/blog/agent-ux-developer-tools",
-    "date": "2026-10-21T00:00:00Z",
-    "source": "ines.io",
-    "source_link": "https://ines.io"
-  },
-  {
     "title": "Reverse engineering the Variax guitar",
     "link": "https://blog.brixit.nl/variax",
     "date": "2026-10-04T16:27:30Z",
     "source": "BrixIT Blog",
     "source_link": "https://blog.brixit.nl/"
-  },
-  {
-    "title": "New to the web platform in September",
-    "link": "https://web.dev/blog/web-platform-09-2026?hl=en",
-    "date": "2026-10-02T07:00:00Z",
-    "source": "web.dev: Blog",
-    "source_link": "https://web.dev/blog/"
   },
   {
     "title": "Replacing the old battery on rechargeable bike lights",
