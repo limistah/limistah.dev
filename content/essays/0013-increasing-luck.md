@@ -4,9 +4,6 @@ date: 2026-10-10
 summary: I have worked harder without realizing it; as a result, bigger things have unintentionally happened in my life, and in hindsight, I am grateful. Now that I tend to have slowed down but subconsciously work even harder than I used to, I wonder if it is a habit or if I was born a hard worker.
 ---
 
-
-# Hard Work, Luck, and the Discipline Between Them
-
 As a boy growing up in the hood, I was regarded as a weakling; I could not withstand pain as much as my peers could. During break periods at primary school, I played back-man (a defensive position) in a [monkey post](https://seye.medium.com/monkey-post-68e641c01e97) football game, and I was excellent at it. My peers would go on to perform different *extreme* but perfected acrobatic stunts — dingba, backflips — but I would rather remain a spectator, in complete awe of these precious abilities.
 
 I can also recall my parents waking us up as early as 5 am to fetch water for the entire household. That single routine helped us develop terrific early-morning habits, making us arrive at school early enough for the 8 am morning assemblies conducted in Nigerian schools.
@@ -66,8 +63,6 @@ In the early part of my journey, when I was undirected and had a blurry vision o
 Unless you are fortunate enough not to need to work hard, or have already settled and achieved what you set out to accomplish in life, hard work will increase your chances of success. As golfer Gary Player famously put it, "The harder I practice, the luckier I get." But going out, mixing with people, and engaging with nature is where the secret to being lucky lies. You don't need permission[^2] to do some things if you *have* to work hard!
 
 Is it a speaking engagement? If not, then what is your plan?
-
----
 
 [^1]: El Niño is a climate pattern involving the warming of the central and eastern tropical Pacific Ocean. It is associated with a weakening of the easterly trade winds, which normally push warm surface water westward. The winds don't literally take a break, of course; the underlying ocean–atmosphere interactions are more complex.
 
