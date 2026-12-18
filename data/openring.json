@@ -1,59 +1,94 @@
 [
   {
-    "title": "Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)",
-    "link": "https://pluralistic.net/2026/12/12/vaderism",
-    "date": "2026-12-12T19:01:54Z",
-    "source": "Pluralistic: Daily links from Cory Doctorow",
-    "source_link": "https://pluralistic.net"
-  },
-  {
-    "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
-    "link": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding",
-    "date": "2026-12-11T21:00:00Z",
+    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
+    "link": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler",
+    "date": "2026-12-18T01:00:00Z",
     "source": "Cloud Blog",
     "source_link": "https://cloud.google.com/blog/"
   },
   {
-    "title": "Introducing GPT‑6.3 Astra",
-    "link": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "date": "2026-12-11T19:00:00Z",
-    "source": "OpenAI News",
-    "source_link": "https://openai.com/news"
-  },
-  {
-    "title": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock",
-    "date": "2026-12-11T18:54:00Z",
+    "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines",
+    "date": "2026-12-17T22:56:00Z",
     "source": "Recent Announcements",
     "source_link": "https://aws.amazon.com/about-aws/whats-new/recent/"
   },
   {
-    "title": "Workers AI - Introducing Clef 2: our most accurate decision model, now on Workers AI",
-    "link": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai",
-    "date": "2026-12-11T17:00:00Z",
-    "source": "Cloudflare changelogs",
-    "source_link": "https://developers.cloudflare.com/changelog/"
-  },
-  {
-    "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-    "link": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
-    "date": "2026-12-11T16:12:47Z",
+    "title": "Build and refine dashboards through conversation in AWS Quick",
+    "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick",
+    "date": "2026-12-17T21:02:54Z",
     "source": "Artificial Intelligence",
     "source_link": "https://aws.amazon.com/blogs/machine-learning/"
   },
   {
-    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
-    "link": "https://blog.cloudflare.com/pq-your-domain",
-    "date": "2026-12-11T15:59:41Z",
+    "title": "Cloudflare Tunnel, Cloudflare Tunnel for SASE - Post-quantum ML-DSA-44 certificates available in Cloudflare Tunnel beta",
+    "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-pq-mldsa-certificates",
+    "date": "2026-12-17T18:34:56Z",
+    "source": "Cloudflare changelogs",
+    "source_link": "https://developers.cloudflare.com/changelog/"
+  },
+  {
+    "title": "Global post-election report",
+    "link": "https://openai.com/index/global-post-election-report",
+    "date": "2026-12-17T17:00:00Z",
+    "source": "OpenAI News",
+    "source_link": "https://openai.com/news"
+  },
+  {
+    "title": "advent of places - clines corners",
+    "link": "https://computer.rip/2026-12-17-advent-17.html",
+    "date": "2026-12-17T00:00:00Z",
+    "source": "computers are bad",
+    "source_link": "https://computer.rip"
+  },
+  {
+    "title": "Pluralistic: More of something worse (16 Dec 2026)",
+    "link": "https://pluralistic.net/2026/12/16/see-you-in-2027",
+    "date": "2026-12-16T22:54:32Z",
+    "source": "Pluralistic: Daily links from Cory Doctorow",
+    "source_link": "https://pluralistic.net"
+  },
+  {
+    "title": "Generate more AI videos in Google Vids through January 31",
+    "link": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer",
+    "date": "2026-12-16T17:00:00Z",
+    "source": "Google Cloud",
+    "source_link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/"
+  },
+  {
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "link": "https://blog.cloudflare.com/radar-2026-year-in-review",
+    "date": "2026-12-16T14:01:07Z",
     "source": "Cloudflare Blog",
     "source_link": "https://blog.cloudflare.com/"
   },
   {
-    "title": "Accurate, robust transcription for real-world audio",
-    "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-    "date": "2026-12-10T17:00:00Z",
-    "source": "Google Cloud",
-    "source_link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/"
+    "title": "The path from AI spend to AI value runs through your infrastructure",
+    "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure",
+    "date": "2026-12-14T17:00:00Z",
+    "source": "Microsoft Azure Blog",
+    "source_link": "https://azure.microsoft.com/en-us/blog/"
+  },
+  {
+    "title": "New to the web platform in November",
+    "link": "https://web.dev/blog/web-platform-11-2026?hl=en",
+    "date": "2026-12-14T08:00:00Z",
+    "source": "web.dev: Blog",
+    "source_link": "https://web.dev/blog/"
+  },
+  {
+    "title": "My Year in Review 2026",
+    "link": "https://ines.io/blog/year-in-review-2026",
+    "date": "2026-12-14T00:00:00Z",
+    "source": "ines.io",
+    "source_link": "https://ines.io"
+  },
+  {
+    "title": "Bullying works",
+    "link": "https://xeiaso.net/blog/2026/bullying-works",
+    "date": "2026-12-13T00:00:00Z",
+    "source": "Xe Iaso's blog",
+    "source_link": "https://xeiaso.net/"
   },
   {
     "title": "HMX Blue Star Silent Tactile",
@@ -61,13 +96,6 @@
     "date": "2026-12-10T09:12:54Z",
     "source": "マリウス",
     "source_link": "https://xn--gckvb8fzb.com/"
-  },
-  {
-    "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-    "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications",
-    "date": "2026-12-09T18:00:00Z",
-    "source": "Microsoft Azure Blog",
-    "source_link": "https://azure.microsoft.com/en-us/blog/"
   },
   {
     "title": "Did Google Break Their Hardware Security Keys?",
@@ -98,13 +126,6 @@
     "source_link": "https://100r.ca"
   },
   {
-    "title": "Temporary credentials travel with requests",
-    "link": "https://tigrisdata.com/blog/temp-creds",
-    "date": "2026-12-01T00:00:00Z",
-    "source": "Xe Iaso's blog",
-    "source_link": "https://xeiaso.net/"
-  },
-  {
     "title": "Hare 0.26.3 released",
     "link": "https://harelang.org/blog/2026-12-01-hare-0.26.3-released",
     "date": "2026-12-01T00:00:00Z",
@@ -112,31 +133,10 @@
     "source_link": "https://harelang.org/blog/"
   },
   {
-    "title": "Agent UX: Building developer tools for humans and their coding agents",
-    "link": "https://ines.io/blog/agent-ux-developer-tools",
-    "date": "2026-10-21T00:00:00Z",
-    "source": "ines.io",
-    "source_link": "https://ines.io"
-  },
-  {
     "title": "Reverse engineering the Variax guitar",
     "link": "https://blog.brixit.nl/variax",
     "date": "2026-10-04T16:27:30Z",
     "source": "BrixIT Blog",
     "source_link": "https://blog.brixit.nl/"
-  },
-  {
-    "title": "New to the web platform in September",
-    "link": "https://web.dev/blog/web-platform-09-2026?hl=en",
-    "date": "2026-10-02T07:00:00Z",
-    "source": "web.dev: Blog",
-    "source_link": "https://web.dev/blog/"
-  },
-  {
-    "title": "Replacing the old battery on rechargeable bike lights",
-    "link": "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights",
-    "date": "2026-09-27T00:00:00Z",
-    "source": "Julia Evans",
-    "source_link": "https://jvns.ca"
   }
 ]
