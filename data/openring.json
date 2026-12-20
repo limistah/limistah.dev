@@ -1,45 +1,66 @@
 [
   {
-    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
-    "link": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler",
-    "date": "2026-12-18T01:00:00Z",
-    "source": "Cloud Blog",
-    "source_link": "https://cloud.google.com/blog/"
-  },
-  {
-    "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines",
-    "date": "2026-12-17T22:56:00Z",
-    "source": "Recent Announcements",
-    "source_link": "https://aws.amazon.com/about-aws/whats-new/recent/"
-  },
-  {
-    "title": "Build and refine dashboards through conversation in AWS Quick",
-    "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick",
-    "date": "2026-12-17T21:02:54Z",
-    "source": "Artificial Intelligence",
-    "source_link": "https://aws.amazon.com/blogs/machine-learning/"
-  },
-  {
-    "title": "Cloudflare Tunnel, Cloudflare Tunnel for SASE - Post-quantum ML-DSA-44 certificates available in Cloudflare Tunnel beta",
-    "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-pq-mldsa-certificates",
-    "date": "2026-12-17T18:34:56Z",
+    "title": "Cloud Workload Security - CWS proxy 0.4.0",
+    "link": "https://developers.cloudflare.com/changelog/post/2026-12-18-cws-proxy-0-4-0",
+    "date": "2026-12-19T09:54:49Z",
     "source": "Cloudflare changelogs",
     "source_link": "https://developers.cloudflare.com/changelog/"
   },
   {
-    "title": "Global post-election report",
-    "link": "https://openai.com/index/global-post-election-report",
-    "date": "2026-12-17T17:00:00Z",
-    "source": "OpenAI News",
-    "source_link": "https://openai.com/news"
-  },
-  {
-    "title": "advent of places - clines corners",
-    "link": "https://computer.rip/2026-12-17-advent-17.html",
-    "date": "2026-12-17T00:00:00Z",
+    "title": "advent of places - alameda non-potable pumping station",
+    "link": "https://computer.rip/2026-12-19-advent-19.html",
+    "date": "2026-12-19T00:00:00Z",
     "source": "computers are bad",
     "source_link": "https://computer.rip"
+  },
+  {
+    "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft",
+    "date": "2026-12-18T22:43:00Z",
+    "source": "Recent Announcements",
+    "source_link": "https://aws.amazon.com/about-aws/whats-new/recent/"
+  },
+  {
+    "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
+    "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+    "date": "2026-12-18T21:30:00Z",
+    "source": "Cloud Blog",
+    "source_link": "https://cloud.google.com/blog/"
+  },
+  {
+    "title": "Introducing GLM 5.4 on Amazon Bedrock",
+    "link": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock",
+    "date": "2026-12-18T19:10:24Z",
+    "source": "Artificial Intelligence",
+    "source_link": "https://aws.amazon.com/blogs/machine-learning/"
+  },
+  {
+    "title": "Strengthening security through modernization",
+    "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization",
+    "date": "2026-12-18T17:00:25Z",
+    "source": "Microsoft Azure Blog",
+    "source_link": "https://azure.microsoft.com/en-us/blog/"
+  },
+  {
+    "title": "Observing BGP during an RPKI outage",
+    "link": "https://blog.cloudflare.com/bgp-during-rpki-outage",
+    "date": "2026-12-18T16:45:08Z",
+    "source": "Cloudflare Blog",
+    "source_link": "https://blog.cloudflare.com/"
+  },
+  {
+    "title": "Ultra-Portable Data Center: Part Three",
+    "link": "https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three",
+    "date": "2026-12-18T13:07:27Z",
+    "source": "マリウス",
+    "source_link": "https://xn--gckvb8fzb.com/"
+  },
+  {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "link": "https://openai.com/index/human-oversight-of-ai-research",
+    "date": "2026-12-18T11:30:00Z",
+    "source": "OpenAI News",
+    "source_link": "https://openai.com/news"
   },
   {
     "title": "Pluralistic: More of something worse (16 Dec 2026)",
@@ -54,20 +75,6 @@
     "date": "2026-12-16T17:00:00Z",
     "source": "Google Cloud",
     "source_link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/"
-  },
-  {
-    "title": "A year in milliseconds: 2026 Radar Year in Review",
-    "link": "https://blog.cloudflare.com/radar-2026-year-in-review",
-    "date": "2026-12-16T14:01:07Z",
-    "source": "Cloudflare Blog",
-    "source_link": "https://blog.cloudflare.com/"
-  },
-  {
-    "title": "The path from AI spend to AI value runs through your infrastructure",
-    "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure",
-    "date": "2026-12-14T17:00:00Z",
-    "source": "Microsoft Azure Blog",
-    "source_link": "https://azure.microsoft.com/en-us/blog/"
   },
   {
     "title": "New to the web platform in November",
@@ -89,13 +96,6 @@
     "date": "2026-12-13T00:00:00Z",
     "source": "Xe Iaso's blog",
     "source_link": "https://xeiaso.net/"
-  },
-  {
-    "title": "HMX Blue Star Silent Tactile",
-    "link": "https://xn--gckvb8fzb.com/hmx-blue-star-silent-tactile",
-    "date": "2026-12-10T09:12:54Z",
-    "source": "マリウス",
-    "source_link": "https://xn--gckvb8fzb.com/"
   },
   {
     "title": "Did Google Break Their Hardware Security Keys?",
