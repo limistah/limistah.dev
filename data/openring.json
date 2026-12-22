@@ -1,45 +1,73 @@
 [
   {
-    "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
-    "link": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler",
-    "date": "2026-12-18T01:00:00Z",
-    "source": "Cloud Blog",
-    "source_link": "https://cloud.google.com/blog/"
-  },
-  {
-    "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines",
-    "date": "2026-12-17T22:56:00Z",
+    "title": "Amazon VPC now supports custom rule limits for individual security groups",
+    "link": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits",
+    "date": "2026-12-21T23:31:00Z",
     "source": "Recent Announcements",
     "source_link": "https://aws.amazon.com/about-aws/whats-new/recent/"
   },
   {
-    "title": "Build and refine dashboards through conversation in AWS Quick",
-    "link": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick",
-    "date": "2026-12-17T21:02:54Z",
+    "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+    "link": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+    "date": "2026-12-21T21:20:55Z",
     "source": "Artificial Intelligence",
     "source_link": "https://aws.amazon.com/blogs/machine-learning/"
   },
   {
-    "title": "Cloudflare Tunnel, Cloudflare Tunnel for SASE - Post-quantum ML-DSA-44 certificates available in Cloudflare Tunnel beta",
-    "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-pq-mldsa-certificates",
-    "date": "2026-12-17T18:34:56Z",
+    "title": "Containers - Default single-instance Container limits doubled to 8 vCPU, 24 GiB memory, and 40 GB disk",
+    "link": "https://developers.cloudflare.com/changelog/post/2026-12-17-double-default-instance-limits",
+    "date": "2026-12-21T18:29:41Z",
     "source": "Cloudflare changelogs",
     "source_link": "https://developers.cloudflare.com/changelog/"
   },
   {
-    "title": "Global post-election report",
-    "link": "https://openai.com/index/global-post-election-report",
-    "date": "2026-12-17T17:00:00Z",
+    "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+    "link": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026",
+    "date": "2026-12-21T17:00:00Z",
+    "source": "Cloud Blog",
+    "source_link": "https://cloud.google.com/blog/"
+  },
+  {
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+    "date": "2026-12-21T16:00:00Z",
+    "source": "Google Cloud",
+    "source_link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/"
+  },
+  {
+    "title": "Introducing OpenAI Voyager",
+    "link": "https://openai.com/index/voyager",
+    "date": "2026-12-21T14:00:00Z",
     "source": "OpenAI News",
     "source_link": "https://openai.com/news"
   },
   {
-    "title": "advent of places - clines corners",
-    "link": "https://computer.rip/2026-12-17-advent-17.html",
-    "date": "2026-12-17T00:00:00Z",
+    "title": "Introducing global rate limiting",
+    "link": "https://blog.cloudflare.com/global-rate-limiting",
+    "date": "2026-12-21T14:00:00Z",
+    "source": "Cloudflare Blog",
+    "source_link": "https://blog.cloudflare.com/"
+  },
+  {
+    "title": "advent of places - little devil's slide military reservation",
+    "link": "https://computer.rip/2026-12-21-advent-21.html",
+    "date": "2026-12-21T00:00:00Z",
     "source": "computers are bad",
     "source_link": "https://computer.rip"
+  },
+  {
+    "title": "Strengthening security through modernization",
+    "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization",
+    "date": "2026-12-18T17:00:25Z",
+    "source": "Microsoft Azure Blog",
+    "source_link": "https://azure.microsoft.com/en-us/blog/"
+  },
+  {
+    "title": "Ultra-Portable Data Center: Part Three",
+    "link": "https://xn--gckvb8fzb.com/ultra-portable-data-center-part-three",
+    "date": "2026-12-18T13:07:27Z",
+    "source": "マリウス",
+    "source_link": "https://xn--gckvb8fzb.com/"
   },
   {
     "title": "Pluralistic: More of something worse (16 Dec 2026)",
@@ -47,27 +75,6 @@
     "date": "2026-12-16T22:54:32Z",
     "source": "Pluralistic: Daily links from Cory Doctorow",
     "source_link": "https://pluralistic.net"
-  },
-  {
-    "title": "Generate more AI videos in Google Vids through January 31",
-    "link": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer",
-    "date": "2026-12-16T17:00:00Z",
-    "source": "Google Cloud",
-    "source_link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/"
-  },
-  {
-    "title": "A year in milliseconds: 2026 Radar Year in Review",
-    "link": "https://blog.cloudflare.com/radar-2026-year-in-review",
-    "date": "2026-12-16T14:01:07Z",
-    "source": "Cloudflare Blog",
-    "source_link": "https://blog.cloudflare.com/"
-  },
-  {
-    "title": "The path from AI spend to AI value runs through your infrastructure",
-    "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure",
-    "date": "2026-12-14T17:00:00Z",
-    "source": "Microsoft Azure Blog",
-    "source_link": "https://azure.microsoft.com/en-us/blog/"
   },
   {
     "title": "New to the web platform in November",
@@ -82,20 +89,6 @@
     "date": "2026-12-14T00:00:00Z",
     "source": "ines.io",
     "source_link": "https://ines.io"
-  },
-  {
-    "title": "Bullying works",
-    "link": "https://xeiaso.net/blog/2026/bullying-works",
-    "date": "2026-12-13T00:00:00Z",
-    "source": "Xe Iaso's blog",
-    "source_link": "https://xeiaso.net/"
-  },
-  {
-    "title": "HMX Blue Star Silent Tactile",
-    "link": "https://xn--gckvb8fzb.com/hmx-blue-star-silent-tactile",
-    "date": "2026-12-10T09:12:54Z",
-    "source": "マリウス",
-    "source_link": "https://xn--gckvb8fzb.com/"
   },
   {
     "title": "Did Google Break Their Hardware Security Keys?",
@@ -138,5 +131,12 @@
     "date": "2026-10-04T16:27:30Z",
     "source": "BrixIT Blog",
     "source_link": "https://blog.brixit.nl/"
+  },
+  {
+    "title": "Replacing the old battery on rechargeable bike lights",
+    "link": "https://jvns.ca/blog/2026/09/27/replacing-the-old-battery-on-rechargeable-bike-lights",
+    "date": "2026-09-27T00:00:00Z",
+    "source": "Julia Evans",
+    "source_link": "https://jvns.ca"
   }
 ]
