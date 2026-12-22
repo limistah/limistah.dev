@@ -5,7 +5,7 @@ layout: "links"
 comments: false
 tocopen: false
 showPostNavLinks: false
-lastmod: 2026-12-18
+lastmod: 2026-12-22
 ---
 
 ### AI/ML
